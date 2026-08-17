@@ -1,0 +1,402 @@
+```css
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #172033;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+header {
+    background-color: #101a35;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.25);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #5ee7ff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #5ee7ff;
+}
+
+
+/* =========================
+   TELA INICIAL
+========================= */
+
+.hero {
+    min-height: 90vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+        linear-gradient(
+            rgba(9, 16, 36, 0.88),
+            rgba(9, 16, 36, 0.95)
+        ),
+        radial-gradient(
+            circle at center,
+            #1c5275,
+            #0b1020 70%
+        );
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: #5ee7ff;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #e4edf7;
+    font-size: 21px;
+    margin-bottom: 35px;
+}
+
+.botao {
+    display: inline-block;
+
+    padding: 14px 32px;
+
+    border-radius: 30px;
+
+    background-color: #5ee7ff;
+    color: #07111f;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    transform: translateY(-4px);
+    background-color: white;
+}
+
+
+/* =========================
+   SEÇÕES
+========================= */
+
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    text-align: center;
+
+    color: #13254a;
+
+    font-size: 38px;
+
+    margin-bottom: 45px;
+}
+
+.secao-escura {
+    background-color: #101a35;
+}
+
+.secao-escura h2 {
+    color: #5ee7ff;
+}
+
+
+/* =========================
+   TEXTO
+========================= */
+
+.conteudo {
+    max-width: 900px;
+
+    margin: auto;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    color: #4c596d;
+}
+
+.conteudo p {
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 25px;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+.card {
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    border: 1px solid #e0e5ee;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    border-color: #5ee7ff;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+.secao-escura .card {
+    background-color: #182343;
+
+    border-color: #29375c;
+
+    color: white;
+}
+
+.icone {
+    font-size: 40px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #176a85;
+
+    font-size: 22px;
+
+    margin-bottom: 12px;
+}
+
+.secao-escura .card h3 {
+    color: #5ee7ff;
+}
+
+.card p {
+    color: #586477;
+}
+
+.secao-escura .card p {
+    color: #d4ddea;
+}
+
+
+/* =========================
+   PASSOS DE PREVENÇÃO
+========================= */
+
+.passos {
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.passo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background-color: #182343;
+
+    padding: 22px;
+
+    margin-bottom: 18px;
+
+    border-radius: 12px;
+
+    border-left: 5px solid #5ee7ff;
+}
+
+.passo span {
+    min-width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 50%;
+
+    background-color: #5ee7ff;
+
+    color: #07111f;
+
+    font-weight: bold;
+
+    font-size: 18px;
+}
+
+.passo h3 {
+    color: #5ee7ff;
+
+    margin-bottom: 5px;
+}
+
+.passo p {
+    color: #d4ddea;
+}
+
+
+/* =========================
+   FRASE FINAL
+========================= */
+
+.frase {
+    background-color: #08101f;
+
+    text-align: center;
+
+    padding: 80px 20px;
+}
+
+.frase h2 {
+    color: white;
+
+    font-size: 32px;
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.frase p {
+    color: #5ee7ff;
+
+    margin-top: 20px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    background-color: #050914;
+
+    color: #8995aa;
+
+    text-align: center;
+
+    padding: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 750px) {
+
+    nav {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    .passo {
+        align-items: flex-start;
+    }
+}
+```
